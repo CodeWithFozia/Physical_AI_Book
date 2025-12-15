@@ -1,0 +1,83 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-color-primary: #34495e; /* Dark Blue Gray - Professional */
+  --ifm-color-primary-dark: #2c3e50;
+  --ifm-color-primary-darker: #293d4f;
+  --ifm-color-primary-darkest: #233140;
+  --ifm-color-primary-light: #3e5673;
+  --ifm-color-primary-lighter: #425c7a;
+  --ifm-color-primary-lightest: #4a6787;
+
+  --ifm-color-secondary: #e74c3c; /* A touch of accent color for emphasis */
+  --ifm-color-success: #2ecc71;
+  --ifm-color-info: #3498db;
+  --ifm-color-warning: #f1c40f;
+  --ifm-color-danger: #e74c3c; /* Matching secondary for danger */
+
+  --ifm-font-family-base: 'Roboto', sans-serif; /* Modern, readable font */
+  --ifm-font-family-monospace: 'Fira Code', monospace; /* Good for code snippets */
+
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #66b3ff; /* Lighter Blue for contrast in dark mode */
+  --ifm-color-primary-dark: #4d99ff;
+  --ifm-color-primary-darker: #408cff;
+  --ifm-color-primary-darkest: #2966b3;
+  --ifm-color-primary-light: #80c6ff;
+  --ifm-color-primary-lighter: #99d6ff;
+  --ifm-color-primary-lightest: #b3e0ff;
+
+  --ifm-color-secondary: #e74c3c; /* Keep accent same or adjust if needed */
+  --ifm-color-success: #2ecc71;
+  --ifm-color-info: #3498db;
+  --ifm-color-warning: #f1c40f;
+  --ifm-color-danger: #e74c3c;
+
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Custom styles for general professionalism */
+body {
+  font-family: var(--ifm-font-family-base);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700; /* Bolder headings for emphasis */
+}
+
+/* Adjust hero banner height and font size for a more concise look */
+.hero {
+  padding: 2rem 0; /* Reduce vertical padding */
+}
+
+.hero__title {
+  font-size: 3.5rem; /* Slightly smaller for a book title */
+}
+
+.hero__subtitle {
+  font-size: 1.5rem;
+}
+
+/* Improve button appearance */
+.button--secondary {
+  background-color: var(--ifm-color-secondary);
+  color: white;
+  border: 1px solid var(--ifm-color-secondary);
+  transition: all 0.3s ease;
+}
+
+.button--secondary:hover {
+  background-color: var(--ifm-color-primary-dark); /* Darken on hover */
+  border-color: var(--ifm-color-primary-dark);
+  color: white;
+}

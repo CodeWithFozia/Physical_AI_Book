@@ -1,0 +1,71 @@
+/**
+ * CSS files with the .module.css suffix will be treated as CSS modules
+ * and scoped locally.
+ */
+
+.heroBanner {
+  padding: 4rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 2rem;
+  }
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2rem; /* Add some space above buttons */
+}
+
+/* New styles for content sections */
+.section {
+  padding: 4rem 0; /* Consistent vertical padding for sections */
+  border-bottom: 1px solid var(--ifm-toc-border-color); /* Subtle separator */
+}
+
+.section:last-child {
+  border-bottom: none; /* No border for the last section */
+}
+
+.section h2 {
+  margin-bottom: 2rem; /* Space below section headings */
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--ifm-color-primary-dark); /* Use a darker primary for headings */
+}
+
+.section h3 {
+  font-size: 1.8rem;
+  margin-top: 1.5rem;
+  color: var(--ifm-color-primary);
+}
+
+.section p {
+  line-height: 1.7; /* Improve readability of paragraphs */
+  font-size: 1.1rem;
+}
+
+.section ul {
+  list-style-type: none; /* Remove default bullet points */
+  padding-left: 0;
+}
+
+.section ul li {
+  margin-bottom: 0.5rem;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.section ul li::before {
+  content: '✓'; /* Custom bullet point */
+  position: absolute;
+  left: 0;
+  color: var(--ifm-color-primary); /* Color for the custom bullet */
+  font-weight: bold;
+}
